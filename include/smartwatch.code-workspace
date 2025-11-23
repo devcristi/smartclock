@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../smartwatch"
+		},
+		{
+			"name": "smartwatch_platformio",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"config.h": "c"
+		}
+	}
+}
